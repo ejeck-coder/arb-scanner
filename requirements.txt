@@ -5,4 +5,5 @@ numpy>=1.24.0
 sentence-transformers>=2.7.0
 scikit-learn>=1.4.0
 openai>=1.0.0
-torch --index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
